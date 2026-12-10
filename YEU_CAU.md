@@ -1,7 +1,7 @@
 # Yêu cầu cho lệnh `rename`
 
-Họ tên: ...
-Lớp: ...
+Họ tên: Hoàng Minh Quang
+Lớp: CNTT2
 
 Nhiệm vụ: viết khung bốn phần cho lệnh mới `rename`, dựa trên `HOP_DONG.md` (hợp đồng app hiện tại) và đề bài bên dưới. Việc giao cho agent làm ở Chặng 5 của `../CAC_BUOC.md`.
 
